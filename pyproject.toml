@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notion-guid-cleaner"
+version = "1.0.0"
+description = "Remove Notion GUID suffixes from exported filenames (CLI + GUI)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+authors = [
+    { name = "Franck Blettner", email = "franck.blettner@nomana-it.fr" },
+]
+keywords = ["notion", "export", "rename", "guid", "cleanup"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: MacOS X",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: X11 Applications",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+notion-guid-cleaner = "notion_guid_cleaner.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fblettner/notion-guid-cleaner"
+Issues   = "https://github.com/fblettner/notion-guid-cleaner/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["notion_guid_cleaner*"]
